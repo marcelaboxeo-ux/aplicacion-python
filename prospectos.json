@@ -1,0 +1,20 @@
+{
+    "pros1": {
+        "nombre": "maria",
+        "curso": "python",
+        "edad": 20,
+        "whatsapp": 3313467985
+    },
+    "pros2": {
+        "nombre": "juan",
+        "curso": "mysql",
+        "edad": 22,
+        "whatsapp": 334591029
+    },
+    "pros3": {
+        "nombre": "esteban",
+        "curso": "java",
+        "edad": 21,
+        "whatsapp": 3398543265
+    }
+}
